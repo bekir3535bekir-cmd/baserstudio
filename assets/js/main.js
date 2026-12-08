@@ -541,6 +541,7 @@ if (wizard) {
       `Telefon: ${d.phone}`,
     ];
     if (d.note.trim()) text.push("", `Not: ${d.note.trim()}`);
+    if (window.bsConversion) window.bsConversion("whatsapp");
     window.open(waLink(text.join("\n")), "_blank", "noopener");
     err.textContent = "";
     $(".w-done", wizard).hidden = false;
